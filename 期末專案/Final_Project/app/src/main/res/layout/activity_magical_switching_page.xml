@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".magical_switching_page"
+    android:background="@drawable/phone_background_2">
+
+    <TextView
+        android:id="@+id/showXYZ"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_gravity="center"
+        tools:layout_editor_absoluteX="188dp"
+        tools:layout_editor_absoluteY="177dp" />
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/font_arrow"
+        android:layout_gravity="center|top"
+        android:layout_marginTop="50dp"
+        android:contentDescription="@string/app_name"/>
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/back_arrow"
+        android:layout_gravity="center|bottom"
+        android:layout_marginBottom="200dp"
+        android:contentDescription="@string/app_name"/>
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/right_arrow"
+        android:layout_gravity="center|end"
+        android:layout_marginBottom="150dp"
+        android:contentDescription="@string/app_name"/>
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/left_arrow"
+        android:layout_gravity="center|start"
+        android:layout_marginBottom="150dp"
+        android:contentDescription="@string/app_name"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="40sp"
+        android:layout_gravity="center|bottom"
+        android:layout_marginBottom="130dp"
+        android:text="@string/tilt_your_phone"
+        android:textAlignment="center"/>
+
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:id="@+id/bottomActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:backgroundTint="@color/colorAccent"
+        app:navigationIcon="@drawable/baseline_menu_24"
+        app:menu="@menu/bottom_menu"
+        app:menuAlignmentMode="auto"/>
+
+    <ImageButton
+        android:id="@+id/back_MainPage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/colorAccent"
+        android:contentDescription="@string/app_name"
+        android:onClick="onClick"
+        android:src="@drawable/baseline_home_24"
+        app:layout_anchor="@id/bottomActionBar"
+        app:layout_anchorGravity="center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

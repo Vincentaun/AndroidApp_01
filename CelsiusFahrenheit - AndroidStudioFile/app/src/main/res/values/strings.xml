@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Celsius&amp;Fahrenheit</string>
+    <string name="celsius_to_fahrenheit">Celsius To Fahrenheit</string>
+    <string name="start">Start</string>
+    <string name="fahremheit">fahremheit</string>
+    <string name="fahrenheit" />
+    <string name="FFahrenheit">Fahrenheit</string>
+    <string name="celsius">celsius</string>
+    <string name="reset">Reset</string>
+    <string name="fahrenheitt">Fahrenheit</string>
+    <string name="fahrenheit123">Fahrenheit</string>
+</resources>

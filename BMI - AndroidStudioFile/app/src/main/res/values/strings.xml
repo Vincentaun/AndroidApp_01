@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">BMI</string>
+    <string name="bmi_calculator">BMI Calculator</string>
+    <string name="weight">weight</string>
+    <string name="height">height</string>
+    <string name="cm">cm</string>
+    <string name="m">m</string>
+    <string name="you_should_go_to_workout_in_the_gym_right_now">You should go to workout in the gym! Right NOW</string>
+    <string name="you_are_a_bit_fat">You are a bit fat!</string>
+    <string name="you_are_normal">You are normal!</string>
+    <string name="you_are_too_skinny">You are too skinny!</string>
+    <string name="_2f">%.2f</string>
+    <string name="summit">Summit</string>
+    <string name="clear">Clear</string>
+    <string name="bmi">BMI :</string>
+    <string name="feedback">FeedBack :</string>
+    <string name="weight_kg">weight(kg)</string>
+    <string name="feedback222">Feedback</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="age">Age</string>
+    <string name="y">" Y"</string>
+</resources>

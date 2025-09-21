@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".bundle_to_RandomDraw"
+    android:background="@drawable/phone_background_2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:orientation="vertical"
+        android:paddingTop="10dp"
+        android:paddingBottom="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:gravity="center"
+            android:text="@string/scale"
+            android:textColor="@color/colorWhite"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/enter_a_scale"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorLightText"/>
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/Upper_limit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:layout_gravity="center"
+        android:layout_marginBottom="250dp"
+        android:background="@drawable/custom_edittext_3"
+        android:elevation="5dp"
+        android:textSize="25sp"
+        android:padding="10dp"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:text=""
+        android:hint="@string/upper_limit"
+        android:autofillHints="null"
+        android:textColorHint="@color/white"/>
+
+    <EditText
+        android:id="@+id/Lower_limit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:layout_gravity="center"
+        android:background="@drawable/custom_edittext_3"
+        android:elevation="5dp"
+        android:textSize="25sp"
+        android:padding="10dp"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:text=""
+        android:hint="@string/lower_limit"
+        android:autofillHints="null"
+        android:textColorHint="@color/white"/>
+
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:id="@+id/bottomActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:backgroundTint="@color/colorAccent"
+        app:navigationIcon="@drawable/baseline_menu_24"
+        app:menu="@menu/bottom_menu"
+        app:menuAlignmentMode="auto"/>
+
+    <ImageButton
+        android:id="@+id/back_MainPage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/colorAccent"
+        android:contentDescription="@string/app_name"
+        android:onClick="onClick"
+        android:src="@drawable/baseline_home_24"
+        app:layout_anchor="@id/bottomActionBar"
+        app:layout_anchorGravity="center" />
+
+    <ImageButton
+        android:id="@+id/summit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="300dp"
+        android:backgroundTint="@android:color/transparent"
+        android:contentDescription="@string/app_name"
+        android:onClick="onClick"
+        android:src="@drawable/baseline_radio_button_checked_24" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
